@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "npi-check"
+version = "0.1.0"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+description = "Check one saved 10-digit National Provider Identifier with the CMS no-prefix Luhn sum."
+keywords = ["npi", "check-digit", "luhn", "identifier", "cms", "offline"]
+readme = "README.md"
+
+[project.scripts]
+npi-check = "npi_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/npi-check"
+Repository = "https://github.com/bde-labs/npi-check"
+Issues = "https://github.com/bde-labs/npi-check/issues"
+
+[tool.setuptools]
+packages = ["npi_check"]
